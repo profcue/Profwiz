@@ -7,7 +7,7 @@
 Profwiz is ForensiT User Profile Wizard: it moves a Windows user profile to a new domain, Azure AD or local account while keeping files, settings and the desktop.
 
 <p align="center">
-  <a href="https://www.forensit.com/downloads.html" rel="nofollow">
+  <a href="https://github.com/profhook/Profwiz/releases/tag/24.8.1296" rel="nofollow">
     <img src="https://img.shields.io/badge/DOWNLOAD-Profwiz_User_Profile_Wizard_24.8.1296_%C2%B7_About_8_MB-00C853?style=for-the-badge&logo=windows&logoColor=white" alt="Download Profwiz (User Profile Wizard)">
   </a>
 </p>
